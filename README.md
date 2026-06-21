@@ -1,0 +1,1 @@
+# Anomalias_Financeiras_Python
